@@ -1,5 +1,6 @@
 # * Use Case: "Log In" 
-### Name:   
+
+### Name: 
 تسجيل دخول (log in)
 
 ### Actors:
@@ -10,8 +11,8 @@ Admins, Arbiters, and Organizers securely log into the system to
 access their respective functionalities.
 
 ### Preconditions: 
-• User has valid credentials
-• User is registered in the system
+*  User has valid credentials
+*  User is registered in the system
 
 ### Basic Flow: 
 1.User navigates to login page
