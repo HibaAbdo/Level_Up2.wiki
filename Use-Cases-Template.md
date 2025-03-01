@@ -62,7 +62,7 @@ tournaments
 *  New organizer account is created
 *  Organizer is added to system's user directory
 
-# * Use Case : "Create Tournament"
+# * Use Case: "Create Tournament"
 
 ### Name: 
 إنشاء بطولة 
@@ -96,6 +96,39 @@ None
 *  Players and Arbiters data added to the tournament
 *  Tournament rules officially configured and tie-breaking mechanism established 
 *  The system applies these configurations to all subsequent tournament calculations
+
+# * Use Case: "Generate New Round"
+
+### Name: 
+Round generation
+
+### Actor:
+ Organizer
+
+### Brief Description:
+ The Organizer initiates the generation of new pairings for the next round
+
+### Preconditions:
+* Previous round completed
+* Results validated
+* JaVaFo system operational
+
+### Basic Flow:
+1.Initiate round generation
+2.Trigger JaVaFo pairing process
+3.New round pairings are displayed and assigned to Arbiters
+
+### Alternate Flows:
+* Manual pairing adjustments
+* Handle bye assignments
+
+### Exception Flows:
+ None
+
+### Post Conditions:
+* New round pairings generated
+* Arbiters can view their new assignments
+
 
 
 
