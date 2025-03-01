@@ -1,4 +1,4 @@
-# 1.Log In 
+# Use Case: Log In 
 ### Name:   
 تسجيل دخول (log in )
 
@@ -10,6 +10,7 @@
 
 ### Preconditions
 •	User has valid credentials
+
 •	User is registered in the system
 
 ### Basic Flow
