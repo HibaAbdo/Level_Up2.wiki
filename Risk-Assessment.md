@@ -11,6 +11,15 @@
 | **R7** | Performance issues due to increased user load. | Medium | High | 10% | Optimize code, implement caching techniques, and conduct stress testing. | Backend Team | Open |  
 | **R8** | Lack of experience among team members with required technologies. | Medium | High | 10% | Provide internal training, pair programming, and allocate time for learning. | Team Leader | Mitigated |  
 | **R9** | Complex UI/UX design affecting usability. | Medium | Medium | 10% | Gather user feedback early, conduct usability testing, and refine the design based on results. | Frontend Team | Open |  
+## **Probability vs. Impact Table**  
+
+| **Probability (%)** | **Low Impact (L)** | **Medium Impact (M)** | **High Impact (H)** | **Very High Impact (VH)** |  
+|--------------------|----------------|----------------|----------------|----------------|  
+| **< 5%** | | | | **R1** |  
+| **5-10%** | | **R5, R9** | **R2, R4, R6, R7, R8** | |  
+| **10-20%** | | | **R3** | |  
+| **20-50%** | | | | |  
+| **> 50%** | | | | |  
 
 ### **Notes**:
 - The risk assessment will be updated over time as the project progresses.  
