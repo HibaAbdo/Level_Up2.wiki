@@ -34,10 +34,10 @@ None
 
 # * Use Case: "Create Organizer"
 
-###Name: 
+### Name: 
 إنشاء منظم (create organizer)
 
-###Actor: 
+### Actor: 
 Admin
 
 ### Brief Description: 
@@ -61,6 +61,7 @@ tournaments
 ### Postconditions:
 *  New organizer account is created
 *  Organizer is added to system's user directory
+
 
 # * Use Case: "Create Tournament"
 
@@ -97,6 +98,7 @@ None
 *  Tournament rules officially configured and tie-breaking mechanism established 
 *  The system applies these configurations to all subsequent tournament calculations
 
+
 # * Use Case: "Generate New Round"
 
 ### Name: 
@@ -128,6 +130,40 @@ Round generation
 ### Post Conditions:
 * New round pairings generated
 * Arbiters can view their new assignments
+
+
+# * Use Case: "Generate Reports"
+
+### Name:
+ التقرير (Reports)
+
+### Actor: 
+Organizer
+
+### Brief Description: 
+The Organizer generates detailed reports on tournament progress, standings, and performance
+
+### Preconditions:
+* Tournament completed
+
+### Basic Flow:
+1. Select report type
+2. Choose reporting parameters
+3. Generate comprehensive report
+4. Export report in desired format (CSV, PDF)
+
+Alternate Flows:
+* Historical data comparison
+
+### Exception Flows:
+None
+
+### Post Conditions:
+* Report successfully created.
+* Report stored in system archive.
+* If exported, a file is downloaded to the Organizer's device
+
+
 
 
 
