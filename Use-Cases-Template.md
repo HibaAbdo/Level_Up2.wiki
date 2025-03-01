@@ -70,23 +70,23 @@ tournaments
 Organizer
 
 ### Brief Description: 
-Add players and arbiters data, set up tournament-specific rules,  including tie-breaking criteria, during the setup phase.
+Add players and arbiters data, set up tournament-specific rules, including tie-breaking criteria, during the setup phase.
 
 ### Preconditions:
-• Organizer logged in.
+• Organizer logged in
 
 ### Basic Flow:
 1.Organizer selects "إنشاء بطولة".
 2.Import players and arbiters information.
 3.Define initial tournament rules, including:
-                                             •Playing system
-                                             •Number of rounds
-                                             •Points for win, loss, or draw
+ • Playing system
+ • Number of rounds
+ • Points for win, loss, or draw
 4.Configure tie-breaking criteria.
 5.Save rule set
 
 ### Alternate Flows:
-•Manual player or arbiter data entry
+• Manual player or arbiter data entry
 
 ### Exception Flows:
 None
