@@ -24,7 +24,7 @@ access their respective functionalities.
 None
 
 ### Exception  Flows: 
-•Invalid credentials: System displays error message.
+•Invalid credentials: System displays error message
 
 ### Postconditions:
 • User is authenticated
@@ -76,13 +76,13 @@ Add players and arbiters data, set up tournament-specific rules, including tie-b
 • Organizer logged in
 
 ### Basic Flow:
-1.Organizer selects "إنشاء بطولة".
-2.Import players and arbiters information.
+1.Organizer selects "إنشاء بطولة"
+2.Import players and arbiters information
 3.Define initial tournament rules, including:
  • Playing system
  • Number of rounds
  • Points for win, loss, or draw
-4.Configure tie-breaking criteria.
+4.Configure tie-breaking criteria
 5.Save rule set
 
 ### Alternate Flows:
@@ -92,9 +92,9 @@ Add players and arbiters data, set up tournament-specific rules, including tie-b
 None
 
 ### Post Conditions:
-• Players and Arbiters data added to the tournament.
-• Tournament rules officially configured and tie-breaking mechanism established.
-• The system applies these configurations to all subsequent tournament calculations.
+• Players and Arbiters data added to the tournament
+• Tournament rules officially configured and tie-breaking mechanism established
+• The system applies these configurations to all subsequent tournament calculations
 
 
 
