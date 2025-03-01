@@ -25,7 +25,7 @@ None.
 ### Exception  Flows : 
 •Invalid credentials: System displays error message.
 
-### Postconditions
+### Postconditions :
 • User is authenticated
 • User's session is established
 • User is directed to role-specific interface
