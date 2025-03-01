@@ -1,9 +1,12 @@
 # 1.Log In 
-### Name:   تسجيل دخول (log in )
+### Name:   
+تسجيل دخول (log in )
 
-### Actors: Admin, Arbiter, Organizer 
+### Actors:
+ Admin, Arbiter, Organizer 
 
-### Brief Description: Admins, Arbiters, and Organizers securely log into the system to access their respective functionalities.
+### Brief Description:
+ Admins, Arbiters, and Organizers securely log into the system to access their respective functionalities.
 
 ### Preconditions
 •	User has valid credentials
