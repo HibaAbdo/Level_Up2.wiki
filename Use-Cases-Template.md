@@ -1,4 +1,4 @@
-# * Use Case: "Log In" 
+# > Use Case: Log In 
 
 ### Name: 
 تسجيل دخول (log in)
@@ -25,16 +25,16 @@ access their respective functionalities.
 None
 
 ### Exception  Flows: 
-•Invalid credentials: System displays error message
+* Invalid credentials: System displays error message
 
 ### Postconditions:
-*  User is authenticated
-*  User's session is established
-*  User is directed to role-specific interface
+*   User is authenticated
+*   User's session is established
+*   User is directed to role-specific interface
 
-# * Use Case: "Create Organizer"
+ # >  Use Case: Create Organizer
 
-### Name: 
+ ### Name: 
 إنشاء منظم (create organizer)
 
 ### Actor: 
@@ -45,7 +45,7 @@ Admins create new Organizer accounts in the system to manage
 tournaments
 
 ### Preconditions: 
-• Admin is logged in
+*  Admin is logged in
 
 ### Basic Flow: 
 1. Admin selects "إنشاء منظم "
@@ -53,17 +53,17 @@ tournaments
 3. System creates new organizer account
 
 ### Alternative Flows: 
-• Duplicate username: System prevents creation, shows error.
+*  Duplicate username: System prevents creation, shows error.
 
 ### Exception Flows: 
-• Invalid input: System highlights errors
+*  Invalid input: System highlights errors
 
 ### Postconditions:
 *  New organizer account is created
 *  Organizer is added to system's user directory
 
 
-# * Use Case: "Create Tournament"
+# >  Use Case: Create Tournament
 
 ### Name: 
 إنشاء بطولة 
@@ -75,31 +75,31 @@ Organizer
 Add players and arbiters data, set up tournament-specific rules, including tie-breaking criteria, during the setup phase.
 
 ### Preconditions:
-• Organizer logged in
+* Organizer logged in
 
 ### Basic Flow:
 1.  Organizer selects "إنشاء بطولة"
 2.  Import players and arbiters information
 3.  Define initial tournament rules, including:
-*   Playing system
-*    Number of rounds
-*    Points for win, loss, or draw
+  *    Playing system
+  *    Number of rounds
+  *    Points for win, loss, or draw
 4.  Configure tie-breaking criteria
 5.  Save rule set
 
 ### Alternate Flows:
-• Manual player or arbiter data entry
+*  Manual player or arbiter data entry
 
 ### Exception Flows:
 None
 
 ### Post Conditions:
-*  Players and Arbiters data added to the tournament
-*  Tournament rules officially configured and tie-breaking mechanism established 
-*  The system applies these configurations to all subsequent tournament calculations
+*   Players and Arbiters data added to the tournament
+*   Tournament rules officially configured and tie-breaking mechanism established 
+*   The system applies these configurations to all subsequent tournament calculations
 
 
-# * Use Case: "Generate New Round"
+# >  Use Case: Generate New Round
 
 ### Name: 
 Round generation
@@ -111,9 +111,9 @@ Round generation
  The Organizer initiates the generation of new pairings for the next round
 
 ### Preconditions:
-* Previous round completed
-* Results validated
-* JaVaFo system operational
+*  Previous round completed
+*  Results validated
+*  JaVaFo system operational
 
 ### Basic Flow:
 1.Initiate round generation
@@ -121,18 +121,18 @@ Round generation
 3.New round pairings are displayed and assigned to Arbiters
 
 ### Alternate Flows:
-* Manual pairing adjustments
-* Handle bye assignments
+*  Manual pairing adjustments
+*  Handle bye assignments
 
 ### Exception Flows:
  None
 
 ### Post Conditions:
-* New round pairings generated
-* Arbiters can view their new assignments
+*  New round pairings generated
+*  Arbiters can view their new assignments
 
 
-# * Use Case: "Generate Reports"
+# >  Use Case: Generate Reports
 
 ### Name:
  التقرير (Reports)
@@ -144,7 +144,7 @@ Organizer
 The Organizer generates detailed reports on tournament progress, standings, and performance
 
 ### Preconditions:
-* Tournament completed
+*  Tournament completed
 
 ### Basic Flow:
 1. Select report type
@@ -153,18 +153,18 @@ The Organizer generates detailed reports on tournament progress, standings, and 
 4. Export report in desired format (CSV, PDF)
 
 Alternate Flows:
-* Historical data comparison
+*  Historical data comparison
 
 ### Exception Flows:
 None
 
 ### Post Conditions:
-* Report successfully created.
-* Report stored in system archive.
-* If exported, a file is downloaded to the Organizer's device
+*  Report successfully created.
+*  Report stored in system archive.
+*  If exported, a file is downloaded to the Organizer's device
 
 
-# * Use Case: "Approve/Reject/Edit Results"
+# >  Use Case: Approve/Reject/Edit Results
 
 ### Name:
  التحقق من صحة النتائج (Results Validation)
@@ -191,11 +191,11 @@ None
 None
 
 ### Post Conditions:
-* Result officially approved/rejected
-* Arbiter notified of rejection
+*  Result officially approved/rejected
+*  Arbiter notified of rejection
 
 
-# * Use Case: "View Assigned Players and Tables"
+# >  Use Case: View Assigned Players and Tables
 
 ### Name: 
 عرض الطاولات 
@@ -207,9 +207,9 @@ None
 The Arbiters can view the players and tables assigned to them during the tournament
 
 ### Preconditions:
-* Arbiter logged into the system
-* Tournament in progress
-* Tables and players must be assigned to the Arbiter
+*  Arbiter logged into the system
+*  Tournament in progress
+*  Tables and players must be assigned to the Arbiter
 
 ### Basic Flow:
 1. The Arbiter navigates to the " عرض الطاولات" section
@@ -225,7 +225,7 @@ None
 The Arbiters can view the players and tables assigned to them
 
 
-# * Use Case: "Input Rounds Results"
+# >  Use Case: Input Rounds Results
 
 ### Name: 
 إرسال  (Submit)
@@ -237,8 +237,8 @@ Arbiter
 The Arbiter records and submits the results of the round they supervise
 
 ### Preconditions:
-* The Arbiter is logged into the system
-* Round completed
+*  The Arbiter is logged into the system
+*  Round completed
 
 ### Basic Flow:
 1. Enter round results (Win, Loss, Draw)
@@ -248,14 +248,14 @@ The Arbiter records and submits the results of the round they supervise
 None
 
 ### Exception Flows:
-•Incomplete  round results
+* Incomplete  round results
 
 ### Post Conditions:
-* Round results recorded
-* Pending organizer validation
+*  Round results recorded
+*  Pending organizer validation
 
 
-# * Use Case: "Record Comments and Player Violations"
+# >  Use Case: Record Comments and Player Violations
 
 ### Name:
 Violation and Comment Logging
@@ -267,9 +267,9 @@ Arbiter
 The Arbiter records comments about a round and logs player violations as per FIDE regulations
 
 ### Preconditions:
-* The Arbiter is logged into the system
-* Round in progress or completed
-* Violation observed
+*  The Arbiter is logged into the system
+*  Round in progress or completed
+*  Violation observed
 
 ### Basic Flow:
 1. Select a table
@@ -286,12 +286,12 @@ Multiple violations in single round
 None
 
 ### Post Conditions:
-* Violation and comments officially recorded
-* Player violation history updated
-* Notifications are sent to the Organizer if thresholds are exceeded
+*  Violation and comments officially recorded
+*  Player violation history updated
+*  Notifications are sent to the Organizer if thresholds are exceeded
 
 
-# * Use Case: "View Standings and Ratings"
+# >  Use Case: View Standings and Ratings
 
 ### Name:
 عرض ترتيب اللاعبين(View players standings)
@@ -303,8 +303,8 @@ Users can view the updated standings and ratings of players during or after the 
 Guest (Public)
 
 ### Preconditions:
-* The standings must be updated for at least one round
-* Ratings and  points  must be calculated based on approved round results
+*  The standings must be updated for at least one round
+*  Ratings and  points  must be calculated based on approved round results
 
 ### Basic Flow:
 1. User navigates to the "عرض ترتيب اللاعبين " section
@@ -320,7 +320,7 @@ None
 The user views the standings and the ratings
 
 
-# * Use Case: "View Pairs"
+# > Use Case: View Pairs
 
 ### Name:
  عرض المزاوجات (View pairs)
@@ -346,6 +346,7 @@ None
 
 ### Post Conditions:
 User views the requested round pairings
+
 
 
 
