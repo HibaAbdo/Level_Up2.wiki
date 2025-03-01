@@ -55,11 +55,11 @@ tournaments
 • Duplicate username: System prevents creation, shows error.
 
 ### Exception Flows: 
-•Invalid input: System highlights errors
+• Invalid input: System highlights errors
 
 ### Postconditions:
-•New organizer account is created
-•Organizer is added to system's user directory
+• New organizer account is created
+• Organizer is added to system's user directory
 
 # * Use Case : "Create Tournament"
 
@@ -73,7 +73,7 @@ Organizer
 Add players and arbiters data, set up tournament-specific rules,  including tie-breaking criteria, during the setup phase.
 
 ### Preconditions:
-•Organizer logged in.
+• Organizer logged in.
 
 ### Basic Flow:
 1.Organizer selects "إنشاء بطولة".
@@ -92,9 +92,9 @@ Add players and arbiters data, set up tournament-specific rules,  including tie-
 None
 
 ### Post Conditions:
-•Players and Arbiters data added to the tournament.
-•Tournament rules officially configured and tie-breaking mechanism established.
-•The system applies these configurations to all subsequent tournament calculations.
+• Players and Arbiters data added to the tournament.
+• Tournament rules officially configured and tie-breaking mechanism established.
+• The system applies these configurations to all subsequent tournament calculations.
 
 
 
