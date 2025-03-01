@@ -63,19 +63,19 @@ tournaments
 
 # * Use Case : "Create Tournament"
 
-Name: 
+###Name: 
 إنشاء بطولة 
 
-Actor: 
+###Actor: 
 Organizer
 
-Brief Description: 
+###Brief Description: 
 Add players and arbiters data, set up tournament-specific rules,  including tie-breaking criteria, during the setup phase.
 
-Preconditions:
+###Preconditions:
 •Organizer logged in.
 
-Basic Flow:
+###Basic Flow:
 1.Organizer selects "إنشاء بطولة".
 2.Import players and arbiters information.
 3.Define initial tournament rules, including:
@@ -83,15 +83,18 @@ Basic Flow:
                                              •Number of rounds
                                              •Points for win, loss, or draw
 4.Configure tie-breaking criteria.
-5.Save rule set.
-Alternate Flows:
-•	Manual player or arbiter data entry.
-Exception Flows:
+5.Save rule set
+
+###Alternate Flows:
+•Manual player or arbiter data entry
+
+###Exception Flows:
 None
-Post Conditions:
-•	Players and Arbiters data added to the tournament.
-•	Tournament rules officially configured and tie-breaking mechanism established.
-•	The system applies these configurations to all subsequent tournament calculations.
+
+###Post Conditions:
+•Players and Arbiters data added to the tournament.
+•Tournament rules officially configured and tie-breaking mechanism established.
+•The system applies these configurations to all subsequent tournament calculations.
 
 
 
