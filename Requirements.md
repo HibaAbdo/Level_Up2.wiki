@@ -11,8 +11,8 @@
 ## Non-Functional Requirements:
 
 * Performance – The system should provide a smooth user experience by ensuring:
-- Page loads within 2 seconds on a standard broadband connection.
-- UI interactions (such as button clicks, carousel transitions) respond within 100 milliseconds.
+   - Page loads within 2 seconds on a standard broadband connection.
+   - UI interactions (such as button clicks, carousel transitions) respond within 100 milliseconds.
 
 * Usability – The interface should allow a first-time user to complete basic operations (such as registration, login, or submitting results) within 2 minutes. At least 90% of users participating in usability tests should rate the system as "easy to use."
 
