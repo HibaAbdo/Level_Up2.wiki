@@ -25,3 +25,6 @@
 - The risk assessment will be updated over time as the project progresses.  
 - Additional risks may be added as they are identified.  
 - Mitigation strategies will be reviewed and improved periodically.
+- Security-related risks such as unauthorized access and data loss (e.g., Risk R1) are acknowledged but will be reassessed and prioritized during the deployment phase.  
+- Current risk priorities focus on development-stage risks like unclear requirements, performance issues, and browser compatibility.  
+- The risk assessment will be updated periodically as the project progresses.
