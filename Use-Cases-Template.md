@@ -25,7 +25,9 @@ access their respective functionalities.
 None
 
 ### Exception  Flows: 
-* Invalid credentials: System displays error message
+* Invalid credentials: System displays error message 
+"اسم المستخدم أو كلمة المرور غير صحيحة. الرجاء المحاولة مرة أخرى"
+User stays on login page with error message displayed.
 
 ### Postconditions:
 *   User is authenticated
