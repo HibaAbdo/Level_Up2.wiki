@@ -11,11 +11,10 @@
 ## Non-Functional Requirements:
 
 * Performance – The system should provide a smooth user experience by ensuring:
--Page loads within 2 seconds on a standard broadband connection.
--UI interactions (such as button clicks, carousel transitions) respond within 100 milliseconds.
+- Page loads within 2 seconds on a standard broadband connection.
+- UI interactions (such as button clicks, carousel transitions) respond within 100 milliseconds.
 
-* Usability – The interface should be intuitive and visually appealing, making it easy for users to navigate and access tournament information.  
+* Usability – The interface should allow a first-time user to complete basic operations (such as registration, login, or submitting results) within 2 minutes. At least 90% of users participating in usability tests should rate the system as "easy to use."
 
-* Compatibility – The web app must function correctly across different screen sizes and modern browsers like Chrome, Firefox, Edge, and Safari.
-
-***
+* Compatibility – The web app will be tested and officially supported on Google Chrome (latest version) and Mozilla Firefox (latest version).  
+Support for Microsoft Edge and Safari will be added if resources allow.
