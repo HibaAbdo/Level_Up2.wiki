@@ -58,7 +58,8 @@ tournaments
 *  Duplicate username: System prevents creation, shows error.
 
 ### Exception Flows: 
-*  Invalid input: System highlights errors
+*  Invalid input: System highlights errors and displays error message "اسم المستخدم موجود بالفعل. الرجاء اختيار اسم مستخدم آخر".
+User stays on Create Organizer page
 
 ### Postconditions:
 *  New organizer account is created
