@@ -251,7 +251,8 @@ The Arbiter records and submits the results of the round they supervise
 None
 
 ### Exception Flows:
-* Incomplete  round results
+* Incomplete  round results, The system displays the error message: "نتائج الجولة غير مكتملة. الرجاء تعبئة جميع الحقول المطلوبة."
+- The Arbiter remains on the "Input Rounds Results" page. Missing or incorrect fields are highlighted, and the submission is blocked until corrections are made.
 
 ### Post Conditions:
 *  Round results recorded
