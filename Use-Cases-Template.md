@@ -27,7 +27,7 @@ None
 ### Exception  Flows: 
 * Invalid credentials: System displays error message 
 "اسم المستخدم أو كلمة المرور غير صحيحة. الرجاء المحاولة مرة أخرى"
-User stays on login page with error message displayed.
+* User stays on login page with error message displayed.
 
 ### Postconditions:
 *   User is authenticated
@@ -59,7 +59,7 @@ tournaments
 
 ### Exception Flows: 
 *  Invalid input: System highlights errors and displays error message "اسم المستخدم موجود بالفعل. الرجاء اختيار اسم مستخدم آخر".
-User stays on Create Organizer page
+* User stays on Create Organizer page
 
 ### Postconditions:
 *  New organizer account is created
@@ -252,7 +252,7 @@ None
 
 ### Exception Flows:
 * Incomplete  round results, The system displays the error message: "نتائج الجولة غير مكتملة. الرجاء تعبئة جميع الحقول المطلوبة."
-- The Arbiter remains on the "Input Rounds Results" page. Missing or incorrect fields are highlighted, and the submission is blocked until corrections are made.
+* The Arbiter remains on the "Input Rounds Results" page. Missing or incorrect fields are highlighted, and the submission is blocked until corrections are made.
 
 ### Post Conditions:
 *  Round results recorded
