@@ -1,2 +1,41 @@
 This section outlines the architectural design and layered structure of the web application, providing an overview of the components and their interactions.
 
+## Components
+
+User authentication is available for Admins, Organizers, and Arbiters through the login screen.
+
+---
+
+**Admin Interface:**  
+Enables the Admin to create new Organizer account in the system and manage tournaments.
+
+---
+
+**Organizer Interface:**  
+Enables the Organizer to create and manage tournaments, import players and arbiters, configure rules and tie-breaking criteria, generate new rounds, and validate results submitted by Arbiters.  
+Organizers can also generate reports and monitor tournament progress.
+
+---
+
+**Arbiter Interface:**  
+Enables the Arbiter to input round results, log player violations during matches, and add comments about the game.  
+Arbiters are responsible for ensuring the integrity of match reporting and maintaining accurate records for each round.
+
+---
+
+**Guest Access (View Only):**  
+Enables Guests (public users) to view tournament standings, player rankings, and round pairings through a read-only interface.  
+This component provides transparency and real-time updates for spectators.
+
+---
+
+**Database:**  
+Serves as the central storage for all application data.  
+This includes user accounts, tournament configurations, rounds, results, player violations, and reports.  
+The database ensures that all changes made through the interfaces are persisted in a consistent and structured manner.
+
+---
+
+## Data Flow
+
+Admins, Organizers, and Arbiters interact with the system through their respective interfaces, performing various management and organizational tasks.
