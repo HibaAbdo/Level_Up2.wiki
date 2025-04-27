@@ -74,3 +74,15 @@ The database ensures that all changes made through the interfaces are persisted 
 ## Data Flow
 
 Admins, Organizers, and Arbiters interact with the system through their respective interfaces, performing various management and organizational tasks.
+
+## Database Design
+
+| Collection Name | Attributes |
+|:----------------|:-----------|
+| Users | user_id, username, email, password (hashed), role (Admin/Organizer/Arbiter), status (active/inactive) |
+| Tournaments | tournament_id, name, start_date, end_date, rules, tie_breaking_criteria, organizer_id |
+| Players | player_id, tournament_id, name, rating, federation |
+| Rounds | round_id, tournament_id, round_number, date |
+| Results | result_id, round_id, player1_id, player2_id, outcome (Win/Loss/Draw), arbiter_id |
+| Violations | violation_id, player_id, round_id, description, arbiter_id, timestamp |
+| Reports | report_id, tournament_id, created_by (Organizer), type (CSV/PDF), date_created |
