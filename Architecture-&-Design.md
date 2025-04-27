@@ -10,6 +10,30 @@ Arbiters input round results, log player violations, and maintain match records.
 Guests (public users) can view tournament standings, player rankings, and round pairings through a read-only interface.  
 The system ensures organized tournament management, real-time updates, and efficient collaboration among different user roles.
 
+---
+
+## Architecture - Three Tier Model
+
+The system is based on a Three-Tier Architecture:
+
+**Presentation Layer:**  
+- Interfaces for Admin, Organizer, Arbiters, and Guests.
+- Responsible for displaying information to users and collecting their inputs.
+- Examples: login screens, tournament creation forms, result submissions.
+
+---
+
+**Business Logic Layer:**  
+- Processes the main logic of the system: tournament management, pairing rounds using JaVaFo, validating results, and generating reports.
+- Coordinates data between the Presentation and Data layers.
+
+---
+
+**Data Layer:**  
+- Manages all data storage and retrieval.
+- Stores user information, tournament data, round results, and player violations in a structured and consistent manner.
+
+---
 
 ## Components
 
