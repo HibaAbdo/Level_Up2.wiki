@@ -72,13 +72,11 @@ The database ensures that all changes made through the interfaces are persisted 
 
 | Collection Name | Attributes |
 |:----------------|:-----------|
-| Users | user_id, username, email, password (hashed), role (Admin/Organizer/Arbiter), status (active/inactive) |
-| Tournaments | tournament_id, name, start_date, end_date, rules, tie_breaking_criteria, organizer_id |
-| Players | player_id, tournament_id, name, rating, federation |
-| Rounds | round_id, tournament_id, round_number, date |
-| Results | result_id, round_id, player1_id, player2_id, outcome (Win/Loss/Draw), arbiter_id |
-| Violations | violation_id, player_id, round_id, description, arbiter_id, timestamp |
-| Reports | report_id, tournament_id, created_by (Organizer), type (CSV/PDF), date_created |
+| Tournaments | id, age_category, date, duration, game_type, name, place, rounds, type |
+| Players | id, birth_date, blitz_rd, blitz_rating, classical_rd, classical_rating, club, fide_blitz_rating, fide_classical_rating, fide_number, fide_rapid_rating, last_seen, name, number, rapid_rd, rapid_rating, registration_date, school, status|
+| Players_Tournaments| player_id, tournament_id, sb, bhc, bhc1, bhc2, games_played, points, rank  |
+| Rounds | id, round_number, tournament_id|
+| Matches| id, match_date, result, black_player_id, white_player_id, round_id, tournament_id |
 
 
 [Blank diagram.pdf](https://github.com/user-attachments/files/19941148/Blank.diagram.pdf)
