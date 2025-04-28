@@ -30,12 +30,13 @@ The Tournament Management System is based on a clear three-layer architecture:
 - Exposes HTTP REST APIs using JSON format.
 
 **Data Layer**
-- Built on MySQL database.
+- Built on *MySQL* database.
 - Stores information about tournaments, matches, players, rounds, and standings.
 - Main tables: players, matches, tournaments, rounds, players_tournaments.
 
 The frontend communicates securely with the backend via HTTP/JSON, and the backend interacts with the database using SQL queries.
 External services like Firebase support authentication and real-time messaging.
+
 ---
 
 ## Components
