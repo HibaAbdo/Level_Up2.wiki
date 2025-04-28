@@ -2,10 +2,10 @@ This section outlines the architectural design and layered structure of the web 
 
 ## System Overview
 
-Level_Up2 is a Tournament Management System, designed as a web application to help Admin, Organizer, Arbiters and Guests manage and participate in chess tournaments efficiently.
+Level_Up2 is a Tournament Management System, designed as a web application to help Admin, Organizers, Arbiters and Guests manage chess tournaments efficiently.
 
-Admin is responsible for managing organizer account and overseeing system access.  
-Organizer can create tournaments, configure rules, manage arbitters, players and rounds, and validate submitted results.  
+Admin is responsible for managing organizers accounts and overseeing system access.  
+Organizer can create tournaments, configure rules, manage arbiters, players and rounds, and validate submitted results.  
 Arbiters input round results, log player violations, and maintain match records.  
 Guests (public users) can view tournament standings, player rankings, and round pairings through a read-only interface.  
 The system ensures organized tournament management, real-time updates, and efficient collaboration among different user roles.
