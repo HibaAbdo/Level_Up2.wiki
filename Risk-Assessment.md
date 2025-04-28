@@ -28,3 +28,9 @@
 - Security-related risks such as unauthorized access and data loss (e.g., Risk R1) are acknowledged but will be reassessed and prioritized during the deployment phase.  
 - Current risk priorities focus on development-stage risks like unclear requirements, performance issues, and browser compatibility.  
 - The risk assessment will be updated periodically as the project progresses.
+
+<footer align="center">
+  <img src="https://github.com/user-attachments/assets/f235c828-117c-40d2-bc19-987bfcce6469" 
+       alt="شطرنج القدس" 
+       width="120" />
+</footer>
