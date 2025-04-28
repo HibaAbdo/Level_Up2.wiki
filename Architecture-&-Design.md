@@ -84,3 +84,10 @@ The database ensures that all changes made through the interfaces are persisted 
 
 
 [Blank diagram (1).pdf](https://github.com/user-attachments/files/19948920/Blank.diagram.1.pdf)
+
+
+<footer align="center">
+  <img src="https://github.com/user-attachments/assets/f235c828-117c-40d2-bc19-987bfcce6469" 
+       alt="شطرنج القدس" 
+       width="120" />
+</footer>
