@@ -12,6 +12,7 @@ Level_Up2 is a **Tournament Management System**, designed as a **web application
 The system ensures **organized tournament management**, **real-time updates**, and **efficient collaboration among different user roles**.
 
 ---
+
 ## Architecture - Three Tier Model
 [Architecture .pdf](https://github.com/user-attachments/files/19947229/Architecture.pdf)
 
@@ -43,7 +44,6 @@ External services like **Firebase** support **authentication** and **real-time m
 ## Components
 
 **User authentication:**
-
 Available for Admins, Organizers, and Arbiters through the login screen.
 
 **Admin Interface:**  
