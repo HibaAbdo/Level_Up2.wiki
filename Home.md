@@ -4,4 +4,3 @@ Welcome to the "Level_Up2" wiki!
 
 This system helps manage chess tournaments efficiently for organizers, arbiters, and players.
 
-وووووو
