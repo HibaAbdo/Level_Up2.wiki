@@ -42,7 +42,7 @@ User authentication is available for Admins, Organizers, and Arbiters through th
 ---
 
 **Admin Interface:**  
-Enables the Admin to create new Organizer account in the system and manage tournaments.
+Enables the Admin to create new Organizer account in the system.
 
 ---
 
@@ -73,7 +73,7 @@ The database ensures that all changes made through the interfaces are persisted 
 
 ## Data Flow
 
-Admins, Organizers, and Arbiters interact with the system through their respective interfaces, performing various management and organizational tasks.
+Admin, Organizers, and Arbiters interact with the system through their respective interfaces, performing various management and organizational tasks.
 
 ## Database Design
 
