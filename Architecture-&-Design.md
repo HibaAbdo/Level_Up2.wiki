@@ -67,12 +67,6 @@ The database ensures that all changes made through the interfaces are persisted 
 
 ---
 
-## Data Flow
-
-Admin, Organizers, and Arbiters interact with the system through their respective interfaces, performing various management and organizational tasks.
-
----
-
 ## Database Design
 
 | Collection Name | Attributes |
