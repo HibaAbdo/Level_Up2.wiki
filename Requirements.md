@@ -18,3 +18,11 @@
 
 * Compatibility – The web app will be tested and officially supported on Google Chrome (latest version) and Mozilla Firefox (latest version).  
 Support for Microsoft Edge and Safari will be added if resources allow.
+
+
+
+<footer align="center">
+  <img src="https://github.com/user-attachments/assets/f235c828-117c-40d2-bc19-987bfcce6469" 
+       alt="شطرنج القدس" 
+       width="120" />
+</footer>
