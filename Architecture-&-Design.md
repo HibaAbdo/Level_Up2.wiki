@@ -17,6 +17,7 @@ The system ensures **organized tournament management**, **real-time updates**, a
 ![WhatsApp Image 2025-04-28 at 22 01 15_80295544](https://github.com/user-attachments/assets/c6c69697-e9f6-4ef2-ad69-e97bbc7dde70)
 [Architecture .pdf](https://github.com/user-attachments/files/19947229/Architecture.pdf)
 
+
 The Tournament Management System is based on a clear three-layer architecture:
 
 **Presentation Layer**
