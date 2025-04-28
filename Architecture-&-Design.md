@@ -43,6 +43,7 @@ External services like **Firebase** support **authentication** and **real-time m
 ## Components
 
 **User authentication:**
+
 Available for Admins, Organizers, and Arbiters through the login screen.
 
 **Admin Interface:**  
