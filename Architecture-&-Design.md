@@ -86,3 +86,7 @@ Admins, Organizers, and Arbiters interact with the system through their respecti
 | Results | result_id, round_id, player1_id, player2_id, outcome (Win/Loss/Draw), arbiter_id |
 | Violations | violation_id, player_id, round_id, description, arbiter_id, timestamp |
 | Reports | report_id, tournament_id, created_by (Organizer), type (CSV/PDF), date_created |
+
+![Blank diagram (2)](https://github.com/user-attachments/assets/62ea6fa2-4452-479d-a666-d286a09ad6e4)
+
+[Blank diagram.pdf](https://github.com/user-attachments/files/19941148/Blank.diagram.pdf)
