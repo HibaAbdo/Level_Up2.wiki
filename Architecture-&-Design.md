@@ -69,7 +69,10 @@ The database ensures that all changes made through the interfaces are persisted 
 ---
 
 ## Database Design
+
 ![Blank diagram (3)](https://github.com/user-attachments/assets/58e053eb-cb8e-447e-837c-38d24d232fbe)
+
+---
 
 | Collection Name | Attributes |
 |:----------------|:-----------|
