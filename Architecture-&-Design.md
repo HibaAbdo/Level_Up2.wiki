@@ -69,6 +69,7 @@ The database ensures that all changes made through the interfaces are persisted 
 ---
 
 ## Database Design
+![Blank diagram (3)](https://github.com/user-attachments/assets/58e053eb-cb8e-447e-837c-38d24d232fbe)
 
 | Collection Name | Attributes |
 |:----------------|:-----------|
@@ -79,4 +80,4 @@ The database ensures that all changes made through the interfaces are persisted 
 | Matches| id, match_date, result, black_player_id, white_player_id, round_id, tournament_id |
 
 
-[Blank diagram.pdf](https://github.com/user-attachments/files/19941148/Blank.diagram.pdf)
+[Blank diagram (1).pdf](https://github.com/user-attachments/files/19948920/Blank.diagram.1.pdf)
