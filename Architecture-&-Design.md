@@ -19,23 +19,23 @@ The system ensures organized tournament management, real-time updates, and effic
 The Tournament Management System is based on a clear three-layer architecture:
 
 **Presentation Layer**
-- Built with React.
-- Provides role-based access for Guests, Arbiters, Organizers, and Admins.
-- Real-time notifications handled via Firebase.
+- Built with **React**.
+- Provides role-based access for **Guests**, **Arbiters**, **Organizers**, and **Admins**.
+- Real-time notifications handled via **Firebase**.
 
 **Business Logic Layer**
-- Implemented using Java Spring Boot.
-- Handles authentication, tournament management, match results, and violation tracking.
-- Integrates JaVaFo.jar for Swiss-system pairing generation.
-- Exposes HTTP REST APIs using JSON format.
+- Implemented using **Java Spring Boot**.
+- Handles **authentication**, **tournament management**, **match results**, and **violation tracking**.
+- Integrates **JaVaFo.jar** for Swiss-system pairing generation.
+- Exposes **HTTP REST APIs** using **JSON** format.
 
 **Data Layer**
-- Built on *MySQL* database.
+- Built on **MySQL** database.
 - Stores information about tournaments, matches, players, rounds, and standings.
 - Main tables: players, matches, tournaments, rounds, players_tournaments.
 
-The frontend communicates securely with the backend via HTTP/JSON, and the backend interacts with the database using SQL queries.
-External services like Firebase support authentication and real-time messaging.
+The frontend communicates securely with the backend via **HTTP/JSON**, and the backend interacts with the database using **SQL queries**.
+External services like **Firebase** support **authentication** and **real-time messaging**.
 
 ---
 
