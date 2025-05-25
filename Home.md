@@ -2,5 +2,6 @@
 
 ![logo-removebg-preview](https://github.com/user-attachments/assets/bc0856a8-0f49-4365-bad3-846f33e25c53)
 
-### This system helps manage chess tournaments efficiently for organizers, arbiters, and players.
+### 
+![video-tutorial](https://github.com/user-attachments/assets/4c03200f-ee02-42c6-aebc-7b7307c60405) This system helps manage chess tournaments efficiently for organizers, arbiters, and players.
 
