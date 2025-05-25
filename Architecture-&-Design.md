@@ -1,4 +1,5 @@
-This section outlines the architectural design and layered structure of the web application, providing an overview of the components and their interactions.
+ 
+![database](https://github.com/user-attachments/assets/49128228-69f7-4ef0-8143-797aad316db4) This section outlines the architectural design and layered structure of the web application, providing an overview of the components and their interactions.
 
 ## System Overview
 
