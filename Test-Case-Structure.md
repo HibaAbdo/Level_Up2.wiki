@@ -7,4 +7,3 @@ The scope of this test plan includes:
 * Player management (add, edit, delete, sort, add by list).
 * Tournament settings modification and deletion.
 * Round progression, match generation, and result assignment.
-Out of scope for this plan: User authentication (login/logout).
