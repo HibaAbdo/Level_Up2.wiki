@@ -1,4 +1,4 @@
- > ![hijab](https://github.com/user-attachments/assets/35037794-f000-41ad-bd0e-ff3f545f0b9f) Samira Abu Elhawa
+ > ![programmer](https://github.com/user-attachments/assets/5975b361-18a3-4dd9-b9a9-cda97db37ad7) Samira Abu Elhawa
 
  > ![programmer](https://github.com/user-attachments/assets/39281e4a-f009-4fdc-9765-911dce180dd0) Hiba Abdo
 
