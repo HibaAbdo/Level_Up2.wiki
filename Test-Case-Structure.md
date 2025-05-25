@@ -9,3 +9,5 @@ The scope of this test includes:
 * Round progression, match generation, and result assignment.
 
 # 3. Test Cases
+![image](https://github.com/user-attachments/assets/a995dda1-0e48-451f-acf7-74e0753b0b58)
+![image](https://github.com/user-attachments/assets/813fe129-7cd5-4d77-961e-f8aadee62bc3)
