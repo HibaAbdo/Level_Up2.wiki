@@ -1,4 +1,4 @@
-# 1. Introduction
+# ![teacher](https://github.com/user-attachments/assets/65ce8d09-1068-48cf-bd69-e9e57fdcda30) 1. Introduction
 This document outlines the test plan for the Tournament Management System, focusing on key functionalities related to tournament creation, management, player handling, and round progression. The goal of these tests is to ensure the quality and stability of the software before release.
 
 # ![testing (1)](https://github.com/user-attachments/assets/1fe3e071-03f3-42a9-9eb3-7c89f299a494) 2. Test Scope
