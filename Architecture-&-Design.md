@@ -68,7 +68,7 @@ The database ensures that all changes made through the interfaces are persisted 
 
 ---
 
-## Database Design
+## ![data](https://github.com/user-attachments/assets/f77262d9-a9cb-4128-b851-8c3a288c0cb9) Database Design
 
 ![Blank diagram (3)](https://github.com/user-attachments/assets/58e053eb-cb8e-447e-837c-38d24d232fbe)
 
