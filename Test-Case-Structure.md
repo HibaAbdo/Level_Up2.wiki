@@ -1,7 +1,7 @@
 # 1. Introduction
 This document outlines the test plan for the Tournament Management System, focusing on key functionalities related to tournament creation, management, player handling, and round progression. The goal of these tests is to ensure the quality and stability of the software before release.
 
-# ![testing](https://github.com/user-attachments/assets/b2b501fc-3ab7-4d36-b945-6e5b816571d6) 2. Test Scope
+#![testing (1)](https://github.com/user-attachments/assets/1fe3e071-03f3-42a9-9eb3-7c89f299a494) 2. Test Scope
 The scope of this test includes:
 * Tournament creation and setup.
 * Player management (add, edit, delete, sort, add by list).
