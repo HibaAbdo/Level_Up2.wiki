@@ -7,3 +7,5 @@ The scope of this test includes:
 * Player management (add, edit, delete, sort, add by list).
 * Tournament settings modification and deletion.
 * Round progression, match generation, and result assignment.
+
+# 3. Test Cases
