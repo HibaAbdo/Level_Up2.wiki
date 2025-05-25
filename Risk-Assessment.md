@@ -1,4 +1,4 @@
-## **Risk Assessment Table**  
+## ![control](https://github.com/user-attachments/assets/c2d3a557-935c-48ca-afc8-abe8a24d2883) **Risk Assessment Table**  
 
 | **Risk ID** | **Risk Description** | **Likelihood** (Low / Medium / High) | **Impact** (Low / Medium / High / Very High) | **Probability (%)** | **Mitigation Strategy** | **Owner** | **Status** |  
 |------------|----------------------|----------------------|----------------------|----------------|-------------------------|-----------|----------|  
