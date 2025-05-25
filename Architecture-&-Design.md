@@ -1,6 +1,6 @@
 This section outlines the architectural design and layered structure of the web application, providing an overview of the components and their interactions.
 
-## System Overview
+## ![system](https://github.com/user-attachments/assets/5ba77be5-fb24-4d47-a458-72a0f80095cc) System Overview
 
 Level_Up2 is a **Tournament Management System**, designed as a **web application** to help Admin, Organizers and Arbiters **manage chess tournaments** efficiently.
 
