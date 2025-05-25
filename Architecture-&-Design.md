@@ -41,7 +41,7 @@ External services like **Firebase** support **authentication** and **real-time m
 
 ---
 
-## Components
+## ![component](https://github.com/user-attachments/assets/fb0866a3-67d8-489d-9696-c853b98db017) Components
 
 **User authentication:**
 Available for Admins, Organizers, and Arbiters through the login screen.
