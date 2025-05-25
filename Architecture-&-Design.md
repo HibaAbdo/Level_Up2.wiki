@@ -86,6 +86,4 @@ The database ensures that all changes made through the interfaces are persisted 
 [Blank diagram (1).pdf](https://github.com/user-attachments/files/19948920/Blank.diagram.1.pdf)
 
 
-<footer align="center">
-  ![logo-removebg-preview](https://github.com/user-attachments/assets/b56b02a9-e896-4030-8761-153a4977b058)
-</footer>
+
