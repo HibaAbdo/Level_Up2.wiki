@@ -13,7 +13,7 @@ The system ensures **organized tournament management**, **real-time updates**, a
 
 ---
 
-## Architecture - Three Tier Model
+##  ![database (1)](https://github.com/user-attachments/assets/10a4009a-2428-4c0d-85ca-c1d0da31fe68) Architecture - Three Tier Model
 ![WhatsApp Image 2025-04-28 at 22 01 15_80295544](https://github.com/user-attachments/assets/c6c69697-e9f6-4ef2-ad69-e97bbc7dde70)
 [Architecture .pdf](https://github.com/user-attachments/files/19947229/Architecture.pdf)
 
