@@ -87,7 +87,7 @@ The database ensures that all changes made through the interfaces are persisted 
 
 
 <footer align="center">
-  <img src="https://github.com/user-attachments/assets/f235c828-117c-40d2-bc19-987bfcce6469" 
+  <img src="![logo-removebg-preview](https://github.com/user-attachments/assets/96f1d61f-9cf7-4a57-8f2b-a7513bef90b7)" 
        alt="شطرنج القدس" 
        width="120" />
 </footer>
