@@ -10,7 +10,7 @@
 | **R4**      | Unclear requirements and scope changes                                                              | Medium     | High                                       | 10%              | Continuously review requirements and document changes                                                  | Project Manager  | Mitigated   |
 | **R5**      | TRF overwrite risk – files are overwritten without keeping backups                                 | Medium     | High – previous data may be lost           | 10%              | Create backup copy before overwriting TRF                                                             | Backend Team     | Open        |
 | **R6**      | Navigation assumptions – UI assumes specific pages/buttons are always present                      | Low        | Low                                        | 5%               | Use conditional rendering and fallback routes                                                          | Frontend Team    | Open        |
-
+| **R7**      | Incorrect user input can break round generation                      | Medium        | High                                        | 10%               | Use strict front-end validation and backend sanitization                                                          | Frontend + Backend    | Mitigated        |
 
 ---
 
