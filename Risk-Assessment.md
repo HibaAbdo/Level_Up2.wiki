@@ -1,31 +1,29 @@
-## ![control](https://github.com/user-attachments/assets/c2d3a557-935c-48ca-afc8-abe8a24d2883) **Risk Assessment Table**  
+## Risk Assessment Table
 
-| **Risk ID** | **Risk Description** | **Likelihood** (Low / Medium / High) | **Impact** (Low / Medium / High / Very High) | **Probability (%)** | **Mitigation Strategy** | **Owner** | **Status** |  
-|------------|----------------------|----------------------|----------------------|----------------|-------------------------|-----------|----------|  
-| **R1** | Unauthorized access or data loss due to weak security. | Low | Very High | 5% | Implement multi-factor authentication, encrypt data, and perform regular backups with recovery testing. | Backend Team | Open |  
-| **R2** | Slow response due to inefficient code. | High | High | 10% | Optimize database queries, enhance caching mechanisms, and conduct performance testing. | Backend Team | Open |  
-| **R3** | Compatibility issues across different browsers and devices. | High | High | 15% | Conduct extensive compatibility testing to ensure support for all browsers and devices. | Frontend Team | Open |  
-| **R4** | Unclear requirements and project scope changes. | Medium | High | 10% | Regularly review requirements and update documentation. | Project Manager | Mitigated |  
-| **R5** | Poor documentation and difficulty in knowledge transfer. | Medium | Medium | 10% | Establish clear documentation standards and conduct regular training sessions. | Project Manager | Open |  
-| **R6** | Security vulnerabilities in user authentication and data protection. | Medium | High | 10% | Follow secure coding practices, implement encryption, and perform security testing. | Backend Team | Open |  
-| **R7** | Performance issues due to increased user load. | Medium | High | 10% | Optimize code, implement caching techniques, and conduct stress testing. | Backend Team | Open |  
-| **R8** | Lack of experience among team members with required technologies. | Medium | High | 10% | Provide internal training, pair programming, and allocate time for learning. | Team Leader | Mitigated |  
-| **R9** | Complex UI/UX design affecting usability. | Medium | Medium | 10% | Gather user feedback early, conduct usability testing, and refine the design based on results. | Frontend Team | Open |  
-## ![important](https://github.com/user-attachments/assets/f8ce98e7-af9b-4f79-bf09-a463bfe2d64d) **Probability vs. Impact Table**  
+### ![⚠️](https://github.com/user-attachments/assets/c2d3a557-935c-48ca-afc8-abe8a24d2883) Risk Assessment Table
 
-| **Probability (%)** | **Low Impact (L)** | **Medium Impact (M)** | **High Impact (H)** | **Very High Impact (VH)** |  
-|--------------------|----------------|----------------|----------------|----------------|  
-| **< 5%** | | | | **R1** |  
-| **5-10%** | | **R5, R9** | **R2, R4, R6, R7, R8** | |  
-| **10-20%** | | | **R3** | |  
-| **20-50%** | | | | |  
-| **> 50%** | | | | |  
+| **Risk ID** | **Risk Description** | **Likelihood** | **Impact** | **Probability (%)** | **Mitigation Strategy** | **Owner** | **Status** |
+|-------------|----------------------|----------------|------------|----------------------|--------------------------|-----------|------------|
+| **R1** | Results may be submitted while incomplete, leading to incorrect standings. | High | High | 20% | Ensure all results are entered before enabling the "Next Round" or "Finish" button. | Frontend Team | In Progress |
+| **R2** | Points calculation mismatch between white and black players. | Medium | High | 15% | Review the points logic to separate white/black scores clearly and add testing. | Frontend Team | Debugging |
+| **R3** | Inconsistent UI across browsers/devices. | High | Medium | 15% | Use responsive CSS, test in Chrome, Safari, Edge. | Frontend Team | Open |
+| **R4** | Bug in score sorting when number of rounds increases. | Medium | High | 10% | Tie round generation to max round count from user input. | Frontend Team | Open |
+| **R5** | Backend integration delay due to unclear data model. | Medium | High | 20% | Design a clean and testable JSON structure early for results and violations. | Backend Team | Open |
+| **R6** | Data loss on page refresh or app crash. | Low | High | 5% | Persist rounds and player state in `localStorage` after every update. | Frontend Team | Implemented |
+| **R7** | Weak UX due to cluttered interface or complex flow. | Medium | Medium | 10% | Simplify forms, add tooltips, and collect user feedback during testing. | Frontend Team | Open |
+| **R8** | Cumulative points miscalculated across rounds. | Medium | High | 10% | Keep round-specific and total scores clearly separated and updated properly. | Frontend Team | In Development |
+| **R9** | Violation tracking logic may become buggy or inconsistent. | Low | Medium | 5% | Centralize violation logic, limit actions per player, test thoroughly. | Frontend Team | Improving |
+| **R10** | Result payload format not compatible with backend API. | Medium | High | 10% | Design and agree on a unified data contract for match results and player status. | Backend Team | Coordinating |
 
-### **Notes**:
-- The risk assessment will be updated over time as the project progresses.  
-- Additional risks may be added as they are identified.  
-- Mitigation strategies will be reviewed and improved periodically.
-- Security-related risks such as unauthorized access and data loss (e.g., Risk R1) are acknowledged but will be reassessed and prioritized during the deployment phase.  
-- Current risk priorities focus on development-stage risks like unclear requirements, performance issues, and browser compatibility.  
-- The risk assessment will be updated periodically as the project progresses.
+---
+
+## 📊 Probability vs. Impact Matrix
+
+| **Probability (%)** | **Low Impact (L)** | **Medium Impact (M)** | **High Impact (H)** | **Very High Impact (VH)** |
+|----------------------|---------------------|------------------------|----------------------|----------------------------|
+| **< 5%**             |                     |                        |                      | R6                         |
+| **5–10%**            |                     | R9                    | R8, R10              |                            |
+| **10–20%**           |                     | R7                    | R2, R4, R5           |                            |
+| **> 20%**            |                     |                        | R1, R3               |                            |
+
 
