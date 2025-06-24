@@ -12,7 +12,7 @@
 
 ---
 
-## 📊 Probability vs. Impact Matrix
+##  Probability vs. Impact Matrix
 
 | **Probability (%)** | **Low Impact (L)** | **Medium Impact (M)** | **High Impact (H)**         | **Very High Impact (VH)** |
 |---------------------|--------------------|------------------------|-----------------------------|----------------------------|
