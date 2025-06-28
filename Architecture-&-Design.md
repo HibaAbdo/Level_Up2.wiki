@@ -2,14 +2,13 @@ This section outlines the architectural design and layered structure of the web 
 
 ## ![system](https://github.com/user-attachments/assets/5ba77be5-fb24-4d47-a458-72a0f80095cc) System Overview
 
-Level_Up2 is a **Tournament Management System**, designed as a **web application** to help Admin, Organizers and Arbiters **manage chess tournaments** efficiently.
+Level_Up2 is a **Tournament Management System**, designed as a **web application** to help Organizers and Arbiters **manage chess tournaments** efficiently.
 
-- **Admin** is responsible for creating and managing organizers accounts.  
-- **Organizers** can create tournaments, configure rules, manage arbiters, players and rounds, and validate submitted results.  
+- **Organizers** is responsible for creating tournaments, configuring rules, managing arbiters, players and rounds, and validating submitted results.  
 - **Arbiters** input round results, log player violations, and maintain match records.  
 - **Guests (public users)** can view tournament standings, player rankings, and round pairings through a read-only interface.  
 
-The system ensures **organized tournament management**, **real-time updates**, and **efficient collaboration among different user roles**.
+The system ensures **organized tournament management**, and **efficient collaboration among different user roles**.
 
 ---
 
@@ -21,9 +20,8 @@ The system ensures **organized tournament management**, **real-time updates**, a
 The Tournament Management System is based on a clear three-layer architecture:
 
 **Presentation Layer**
-- Built with **React**.
-- Provides role-based access for **Guests**, **Arbiters**, **Organizers**, and **Admins**.
-- Real-time notifications handled via **Firebase**.
+- Built with **React-Vite**.
+- Provides role-based access for **Guests**, **Arbiters**, and **Organizers**.
 
 **Business Logic Layer**
 - Implemented using **Java Spring Boot**.
@@ -32,26 +30,22 @@ The Tournament Management System is based on a clear three-layer architecture:
 - Exposes **HTTP REST APIs** using **JSON** format.
 
 **Data Layer**
-- Built on **MySQL** database.
+- Built on **JPA** database.
 - Stores information about tournaments, matches, players, rounds, and standings.
-- Main tables: players, matches, tournaments, rounds, players_tournaments.
+- Main tables: arbiters, players, matches, tournaments, rounds.
 
 The frontend communicates securely with the backend via **HTTP/JSON**, and the backend interacts with the database using **SQL queries**.
-External services like **Firebase** support **authentication** and **real-time messaging**.
 
 ---
 
 ## ![component](https://github.com/user-attachments/assets/fb0866a3-67d8-489d-9696-c853b98db017) Components
 
 **User authentication:**
-Available for Admins, Organizers, and Arbiters through the login screen.
-
-**Admin Interface:**  
-Enables the Admin to create new Organizers accounts in the system.
+Available for Organizers, and Arbiters through the login screen.
 
 **Organizer Interface:**  
-Enables Organizers to create and manage tournaments, import players and arbiters, configure rules and tie-breaking criteria, generate new rounds, and validate results submitted by Arbiters.  
-Organizers can also generate reports and monitor tournament progress.
+Enables Organizers to create and manage tournaments, import players , configure rules and tie-breaking criteria, generate new rounds, and validate results submitted by Arbiters.  
+Organizers can also monitor tournament progress.
 
 **Arbiter Interface:**  
 Enables Arbiters to input round results, log players violations during matches, and add comments about the game.  
@@ -76,8 +70,8 @@ The database ensures that all changes made through the interfaces are persisted 
 
 | Collection Name | Attributes |
 |:----------------|:-----------|
-| Tournaments | id, age_category, date, duration, game_type, name, place, rounds, type |
-| Players | id, birth_date, blitz_rd, blitz_rating, classical_rd, classical_rating, club, fide_blitz_rating, fide_classical_rating, fide_number, fide_rapid_rating, last_seen, name, number, rapid_rd, rapid_rating, registration_date, school, status|
+| Tournaments | id, name, country, city, start_date, end_date, rounds, number_of_players, type, bye_value, tie_breakers, arbiter_id, players|
+| Players | id, player_id, gender, name, rating, birth_year, country, fide_id, total_score, rank, confirm_attendance, tournament_id, white_player, black_player|
 | Players_Tournaments| player_id, tournament_id, sb, bhc, bhc1, bhc2, games_played, points, rank  |
 | Rounds | id, round_number, tournament_id|
 | Matches| id, match_date, result, black_player_id, white_player_id, round_id, tournament_id |
