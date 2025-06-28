@@ -89,7 +89,7 @@ Add players, confirm attendance, and manage player order.
 - Remove a player before the tournament starts  
 
 **Exception Flows:**  
-- Incomplete data: The system displays a message  
+None
 
 **Postconditions:**  
 - The player list and attendance statuses are updated  
