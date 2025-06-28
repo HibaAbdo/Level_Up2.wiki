@@ -81,3 +81,32 @@ The database ensures that all changes made through the interfaces are persisted 
 
 
 
+
+flowchart LR
+  subgraph Frontend [Presentation Layer]
+    A[Guest<br/>(view-only)] -->|GET /api/standings, /api/pairings| B[React-Vite]
+    C[Arbiter] -->|POST /api/results, /api/violations| B
+    D[Organizer] -->|POST/PUT /api/tournaments<br/>/api/players<br/>/api/rounds| B
+  end
+
+  subgraph Backend [Business Logic Layer]
+    B -->|HTTP/JSON| E[Spring Boot REST]
+    E --> F[AuthService<br/>(JWT / Spring Security)]
+    E --> G[TournamentService<br/>(CRUD + JaVaFo)]
+    E --> H[PlayerService]
+    E --> I[RoundService]
+    E --> J[ViolationService]
+  end
+
+  subgraph Database [Data Layer]
+    F -->|validate token| K[(users)]
+    G -->|read/write| L[(tournaments)]
+    H -->|read/write| M[(players)]
+    I -->|read/write| N[(rounds & matches)]
+    J -->|read/write| O[(violations)]
+  end
+
+  style Frontend fill:#f9f,stroke:#333,stroke-width:1px
+  style Backend  fill:#cff,stroke:#333,stroke-width:1px
+  style Database fill:#fcf,stroke:#333,stroke-width:1px
+
