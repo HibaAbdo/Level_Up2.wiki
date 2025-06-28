@@ -1,323 +1,350 @@
-# > Use Case: Log In 
+# 🎯 Use Cases – Chess Tournament Management System
 
-### Name: 
-تسجيل دخول (log in)
+---
 
-### Actors:
-Organizer, Arbiter
+## ✅ Use Case: Log In
 
-### Brief Description:
-Organizers and Arbiters, securely log into the system to 
-access their respective functionalities.
+**Name:**  
+Log In
 
-### Preconditions: 
-*  User has valid credentials
-*  User is registered in the system
+**Actors:**  
+Admin, Organizer, Arbiter
 
-### Basic Flow: 
-1. User enters username and password
-2. System validates credentials
-3. System grants access based on user role
-4. System redirects user to appropriate dashboard
+**Brief Description:**  
+Registered users (Admin, Organizer, Arbiter) log in to the system using their username and password to access role-specific functionalities.
 
-### Alternative Flows: 
+**Preconditions:**  
+- The user is registered in the system  
+- Credentials are valid  
+
+**Basic Flow:**  
+1. The user navigates to the login page  
+2. The user enters their username and password  
+3. The system validates the credentials  
+4. The system determines the user's role  
+5. The user is redirected to their dashboard  
+
+**Alternate Flows:**  
 None
 
-### Exception  Flows: 
-* Invalid credentials: System displays error message 
-"فشل تسجيل الدخول، تأكد من البيانات'"
-* User stays on login page with error message displayed.
+**Exception Flows:**  
+- Invalid credentials: The system displays the message:  
+  *"The username or password is incorrect. Please try again."*  
+- The user remains on the login page  
 
-### Postconditions:
-*   User is authenticated
-*   User's session is established
-*   User is directed to role-specific interface
+**Postconditions:**  
+- Authentication is successful  
+- The user session starts  
+- Access to the appropriate dashboard is granted  
 
+---
 
-# >  Use Case: Create Tournament
+## ✅ Use Case: Create Tournament
 
-### Name: 
-إنشاء بطولة 
+**Name:**  
+Create Tournament
 
-### Actor: 
+**Actor:**  
 Organizer
 
-### Brief Description: 
-Add players data, set up tournament-specific rules, including tie-breaking criteria, during the setup phase.
+**Brief Description:**  
+The Organizer creates a new tournament and configures its basic settings.
 
-### Preconditions:
-* Organizer logged in
+**Preconditions:**  
+- The Organizer is logged in  
 
-### Basic Flow:
-1.  Organizer selects "إنشاء بطولة"
-2.  Define initial tournament rules, including:
-  *    Playing system
-  *    Number of rounds
-  *    Points for win, loss, or draw  
-  *    Configure tie-breaking criteria
-3.  Save rule set
-4.  Inserts players information
+**Basic Flow:**  
+1. The Organizer selects "Create Tournament"  
+2. The Organizer enters tournament details (name, number of rounds, scoring system, tiebreak rules)  
+3. The Organizer saves the configuration  
 
-### Alternate Flows:
-None
+**Alternate Flows:**  
+- Entering players manually or uploading a list  
 
-### Exception Flows:
-None
+**Exception Flows:**  
+- Incomplete input: The system highlights the required fields  
 
-### Post Conditions:
-*   Tournament rules officially configured and tie-breaking mechanism established 
-*   Players data added to the tournament
-*   The system applies these configurations to all subsequent tournament calculations
+**Postconditions:**  
+- The tournament is created and settings are saved successfully  
 
+---
 
-# >  Use Case: Generate New Round
+## ✅ Use Case: Manage Players
 
-### Name: 
-Round generation
+**Name:**  
+Manage Players
 
-### Actor:
- Organizer
-
-### Brief Description:
- The Organizer initiates the generation of new pairings for the next round
-
-### Preconditions:
-*  Previous round completed
-*  Results validated
-*  JaVaFo system operational
-
-### Basic Flow:
-1.Initiate round generation
-2.Trigger JaVaFo pairing process
-3.New round pairings are displayed and assigned to Arbiters
-
-### Alternate Flows:
-*  Handle bye assignments
-
-### Exception Flows:
- None
-
-### Post Conditions:
-*  New round pairings generated
-*  Arbiters can view their new assignments
-
-
-# >  Use Case: Input Rounds Results
-
-### Name: 
-إرسال  (Submit)
-
-### Actor: 
-Arbiter
-
-### Brief Description: 
-The Arbiter records and submits the results of the round they supervise
-
-### Preconditions:
-*  The Arbiter is logged into the system
-*  Round completed
-
-### Basic Flow:
-1. Enter round results (Win, Loss, Draw)
-2. Submit results for validation
-
-### Alternate Flows:
-None
-
-### Exception Flows:
-* Incomplete  round results, The system displays the error message: "نتائج الجولة غير مكتملة. الرجاء تعبئة جميع الحقول المطلوبة."
-* The Arbiter remains on the "Input Rounds Results" page. Missing or incorrect fields are highlighted, and the submission is blocked until corrections are made.
-
-### Post Conditions:
-*  Round results recorded
-*  Pending organizer validation
-
-
-# >  Use Case: Record Comments and Player Violations
-
-### Name:
-Violation and Comment Logging
-
-### Actor: 
-Arbiter
-
-### Brief Description:
-The Arbiter records comments about a round and logs player violations as per FIDE regulations
-
-### Preconditions:
-*  The Arbiter is logged into the system
-*  Round in progress or completed
-*  Violation observed
-
-### Basic Flow:
-1. Select a table
-2. Add comments about the round
-3. Identify specific violation type
-4. Select player involved
-5. Record violation details
-6. Save records and Update the System
-
-### Alternate Flows:
-Multiple violations in single round
-
-### Exception Flows:
-None
-
-### Post Conditions:
-*  Violation and comments officially recorded
-*  Player violation history updated
-*  Notifications are sent to the Organizer if thresholds are exceeded
-
-
-# >  Use Case: View Standings and Ratings
-
-### Name:
-عرض ترتيب اللاعبين(View players standings)
-
-### Brief Description: 
-Users can view the updated standings and ratings of players during or after the tournament
-
-### Actor: 
-Guest (Public)
-
-### Preconditions:
-*  The standings must be updated for at least one round
-*  Ratings and  points  must be calculated based on approved round results
-
-### Basic Flow:
-1. User navigates to the "عرض ترتيب اللاعبين " section
-2. System displays the updated standings, sorted based on tournament rules, results and tie-breaking criteria
-
-### Alternate Flows:
-None
-
-### Exception Flows:
-None
-
-### Post Conditions:
-The user views the standings and the ratings
-
-
-# > Use Case: View Pairs
-
-### Name:
- عرض المزاوجات (View pairs)
-
-### Brief Description:
- Users can view players pairings for each round
-
-### Actor: 
-Guest(Public)
-
-### Preconditions:
-The pairs must be generated based on approved round results
-
-### Basic Flow:
-1. User navigates to the "عرض المزاوجات " section.
-2. The system displays the pairings for the current round
-
-### Alternate Flows:
-View previous rounds pairs  with their results
-
-### Exception Flows:
-None
-
-### Post Conditions:
-User views the requested round pairings
-
-
-
-# >  Use Case: Generate Reports
-
-### Name:
- التقرير (Reports)
-
-### Actor: 
+**Actor:**  
 Organizer
 
-### Brief Description: 
-The Organizer generates detailed reports on tournament progress, standings, and performance
+**Brief Description:**  
+Add players, confirm attendance, and manage player order.
 
-### Preconditions:
-*  Tournament completed
+**Preconditions:**  
+- A tournament has been created  
+- The Organizer is logged in  
 
-### Basic Flow:
-1. Select report type
-2. Choose reporting parameters
-3. Generate comprehensive report
-4. Export report in desired format (CSV, PDF)
+**Basic Flow:**  
+1. Add a single player or multiple players in bulk  
+2. Confirm player attendance  
+3. Sort players (randomly or by rating)  
 
-Alternate Flows:
-*  Historical data comparison
+**Alternate Flows:**  
+- Remove a player before the tournament starts  
 
-### Exception Flows:
+**Exception Flows:**  
+- Incomplete data: The system displays an alert message  
+
+**Postconditions:**  
+- The player list and attendance statuses are updated  
+
+---
+
+## ✅ Use Case: Generate Round
+
+**Name:**  
+Generate New Round
+
+**Actor:**  
+Organizer
+
+**Brief Description:**  
+Generate the pairings for the next round using JaVaFo.
+
+**Preconditions:**  
+- The previous round is completed and approved  
+- JaVaFo is available  
+
+**Basic Flow:**  
+1. The Organizer selects "Generate New Round"  
+2. The system invokes JaVaFo to generate pairings  
+3. The system displays the new pairings  
+
+**Alternate Flows:**  
+- Manually adjust pairings before confirming  
+
+**Exception Flows:**  
+- Pairing generation error: The system displays an alert  
+
+**Postconditions:**  
+- The new round pairings are saved  
+
+---
+
+## ✅ Use Case: Submit Round Results
+
+**Name:**  
+Submit Round Results
+
+**Actor:**  
+Arbiter
+
+**Brief Description:**  
+The Arbiter records the results of matches after the round is completed.
+
+**Preconditions:**  
+- The round has been completed  
+- The Arbiter is logged in  
+
+**Basic Flow:**  
+1. The Arbiter opens the results page  
+2. The Arbiter enters the results for all tables  
+3. The Arbiter submits the results  
+
+**Alternate Flows:**  
 None
 
-### Post Conditions:
-*  Report successfully created.
-*  Report stored in system archive.
-*  If exported, a file is downloaded to the Organizer's device
+**Exception Flows:**  
+- Incomplete results:  
+  *"Round results are incomplete. Please fill in all required fields."*  
 
-# >  Use Case: Approve/Reject/Edit Results
+**Postconditions:**  
+- Results are recorded and pending Organizer review  
 
-### Name:
- التحقق من صحة النتائج (Results Validation)
+---
 
-### Actor:
- Organizer
+## ✅ Use Case: Record Violations and Comments
 
-### Brief Description: 
-Validate or edit round results submitted by Arbiters
+**Name:**  
+Record Violations and Comments
 
-### Preconditions:
-Round results submitted by arbiter
+**Actor:**  
+Arbiter
 
-### Basic Flow:
-1. Review submitted round results
-2. Approve or reject result or edit if needed
-3. Provide explanation for rejection
-4. Notify arbiter of the rejection
+**Brief Description:**  
+Record player violations or comments related to the round.
 
-### Alternate Flows:
+**Preconditions:**  
+- The round is in progress or completed  
+- The Arbiter is logged in  
+
+**Basic Flow:**  
+1. Select the table  
+2. Select the player  
+3. Record the violation type or comment  
+4. Save the record  
+
+**Alternate Flows:**  
+- Record multiple violations in a single round  
+
+**Exception Flows:**  
 None
 
-### Exception Flows:
+**Postconditions:**  
+- Violation record is saved and player status is updated  
+
+---
+
+## ✅ Use Case: View Pairings
+
+**Name:**  
+View Pairings
+
+**Actor:**  
+Organizer, Arbiter, Guest
+
+**Brief Description:**  
+View current and past round pairings along with results.
+
+**Preconditions:**  
+- Pairings have been generated and approved  
+
+**Basic Flow:**  
+1. The user navigates to the pairings page  
+2. The user selects the round  
+3. The system displays the list of pairings and their statuses  
+
+**Alternate Flows:**  
+- View previous rounds  
+
+**Exception Flows:**  
 None
 
-### Post Conditions:
-*  Result officially approved/rejected
-*  Arbiter notified of rejection
+**Postconditions:**  
+- The user can view the selected pairings  
 
+---
 
+## ✅ Use Case: View Standings
 
-# >  Use Case: View Assigned Players and Tables
+**Name:**  
+View Standings
 
-### Name: 
-عرض الطاولات 
- 
-### Actor:
- Arbiter
+**Actor:**  
+Organizer, Guest
 
-### Brief Description: 
-The Arbiters can view the players and tables assigned to them during the tournament
+**Brief Description:**  
+View player rankings based on round results.
 
-### Preconditions:
-*  Arbiter logged into the system
-*  Tournament in progress
-*  Tables and players must be assigned to the Arbiter
+**Preconditions:**  
+- At least one round result has been approved  
 
-### Basic Flow:
-1. The Arbiter navigates to the " عرض الطاولات" section
-2. The Arbiter views the details of assigned tables and players
+**Basic Flow:**  
+1. The user opens the standings page  
+2. The system displays standings sorted by points and tiebreak criteria  
 
-### Alternate Flows:
+**Alternate Flows:**  
 None
 
-### Exception Flows:
+**Exception Flows:**  
 None
 
-### Post Conditions:
-The Arbiters can view the players and tables assigned to them
+**Postconditions:**  
+- The user can see the current rankings  
+
+---
+
+## ✅ Use Case: Archive Tournament
+
+**Name:**  
+Archive Tournament
+
+**Actor:**  
+Organizer
+
+**Brief Description:**  
+Move a completed tournament to the archive, where it is visible in the archived tournaments section.
+
+**Preconditions:**  
+- The tournament has been completed  
+
+**Basic Flow:**  
+1. The Organizer selects "Archive Tournament"  
+2. The Organizer confirms the action  
+3. The system saves the archived status  
+
+**Alternate Flows:**  
+None
+
+**Exception Flows:**  
+None
+
+**Postconditions:**  
+- The tournament is marked as archived  
+
+---
+
+## ✅ Use Case: Manage Tournament Settings
+
+**Name:**  
+Manage Tournament Settings
+
+**Actor:**  
+Organizer
+
+**Brief Description:**  
+Edit tournament settings (name, number of rounds, tiebreak rules) after creation.
+
+**Preconditions:**  
+- The tournament exists  
+- The Organizer is logged in  
+
+**Basic Flow:**  
+1. Open the tournament settings page  
+2. Update the required information  
+3. Save the changes  
+
+**Alternate Flows:**  
+None
+
+**Exception Flows:**  
+- Invalid input: The system displays an alert  
+
+**Postconditions:**  
+- The tournament settings are updated  
+
+---
+
+## ✅ Use Case: Manage Forbidden and Predefined Pairs
+
+**Name:**  
+Manage Forbidden and Predefined Pairs
+
+**Actor:**  
+Organizer
+
+**Brief Description:**  
+Define pairs of players who cannot face each other (forbidden pairs) or pairs who must play (predefined pairs).
+
+**Preconditions:**  
+- The tournament has been created  
+
+**Basic Flow:**  
+1. Open the pairing management page  
+2. Select the players to configure  
+3. Save the configuration  
+
+**Alternate Flows:**  
+None
+
+**Exception Flows:**  
+- Selecting players not in the tournament: The system displays an alert  
+
+**Postconditions:**  
+- The pairing rules are updated in the database  
+
+---
+
 
 <footer align="center">
   <img src="https://github.com/user-attachments/assets/f235c828-117c-40d2-bc19-987bfcce6469" 
