@@ -65,7 +65,7 @@ None
 
 ---
 
-## ✅ Use Case: Manage Players
+## > Use Case: Manage Players
 
 **Name:**  
 Manage Players
@@ -89,7 +89,7 @@ Add players, confirm attendance, and manage player order.
 - Remove a player before the tournament starts  
 
 **Exception Flows:**  
-- Incomplete data: The system displays an alert message  
+- Incomplete data: The system displays a message  
 
 **Postconditions:**  
 - The player list and attendance statuses are updated  
@@ -117,10 +117,10 @@ Generate the pairings for the next round using JaVaFo.
 3. The system displays the new pairings  
 
 **Alternate Flows:**  
-- Manually adjust pairings before confirming  
+None
 
 **Exception Flows:**  
-- Pairing generation error: The system displays an alert  
+- Pairing generation error: The system displays a message
 
 **Postconditions:**  
 - The new round pairings are saved  
@@ -159,7 +159,7 @@ None
 
 ---
 
-## ✅ Use Case: Record Violations and Comments
+## > Use Case: Record Violations and Comments
 
 **Name:**  
 Record Violations and Comments
@@ -175,10 +175,9 @@ Record player violations or comments related to the round.
 - The Arbiter is logged in  
 
 **Basic Flow:**  
-1. Select the table  
-2. Select the player  
-3. Record the violation type or comment  
-4. Save the record  
+1. Select the player  
+2. Record the violation type or comment  
+3. Save the record  
 
 **Alternate Flows:**  
 - Record multiple violations in a single round  
@@ -191,7 +190,7 @@ None
 
 ---
 
-## ✅ Use Case: View Pairings
+## > Use Case: View Pairings
 
 **Name:**  
 View Pairings
@@ -203,7 +202,7 @@ Organizer, Arbiter, Guest
 View current and past round pairings along with results.
 
 **Preconditions:**  
-- Pairings have been generated and approved  
+- Pairings have been generated   
 
 **Basic Flow:**  
 1. The user navigates to the pairings page  
@@ -221,7 +220,7 @@ None
 
 ---
 
-## ✅ Use Case: View Standings
+## > Use Case: View Standings
 
 **Name:**  
 View Standings
@@ -250,7 +249,7 @@ None
 
 ---
 
-## ✅ Use Case: Archive Tournament
+## > Use Case: Archive Tournament
 
 **Name:**  
 Archive Tournament
@@ -262,7 +261,7 @@ Organizer
 Move a completed tournament to the archive, where it is visible in the archived tournaments section.
 
 **Preconditions:**  
-- The tournament has been completed  
+- The tournament has been created  
 
 **Basic Flow:**  
 1. The Organizer selects "Archive Tournament"  
@@ -280,7 +279,7 @@ None
 
 ---
 
-## ✅ Use Case: Manage Tournament Settings
+## > Use Case: Manage Tournament Settings
 
 **Name:**  
 Manage Tournament Settings
@@ -289,7 +288,7 @@ Manage Tournament Settings
 Organizer
 
 **Brief Description:**  
-Edit tournament settings (name, number of rounds, tiebreak rules) after creation.
+Edit tournament settings (name, number of rounds, tiebreak rules, etc.) after creation.
 
 **Preconditions:**  
 - The tournament exists  
@@ -304,40 +303,10 @@ Edit tournament settings (name, number of rounds, tiebreak rules) after creation
 None
 
 **Exception Flows:**  
-- Invalid input: The system displays an alert  
+- Invalid input: The system displays a message
 
 **Postconditions:**  
 - The tournament settings are updated  
-
----
-
-## ✅ Use Case: Manage Forbidden and Predefined Pairs
-
-**Name:**  
-Manage Forbidden and Predefined Pairs
-
-**Actor:**  
-Organizer
-
-**Brief Description:**  
-Define pairs of players who cannot face each other (forbidden pairs) or pairs who must play (predefined pairs).
-
-**Preconditions:**  
-- The tournament has been created  
-
-**Basic Flow:**  
-1. Open the pairing management page  
-2. Select the players to configure  
-3. Save the configuration  
-
-**Alternate Flows:**  
-None
-
-**Exception Flows:**  
-- Selecting players not in the tournament: The system displays an alert  
-
-**Postconditions:**  
-- The pairing rules are updated in the database  
 
 ---
 
