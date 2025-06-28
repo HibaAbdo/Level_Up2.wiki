@@ -96,7 +96,7 @@ None
 
 ---
 
-## ✅ Use Case: Generate Round
+## > Use Case: Generate Round
 
 **Name:**  
 Generate New Round
@@ -108,7 +108,7 @@ Organizer
 Generate the pairings for the next round using JaVaFo.
 
 **Preconditions:**  
-- The previous round is completed and approved  
+- The previous round is completed and all results recorded
 - JaVaFo is available  
 
 **Basic Flow:**  
@@ -120,14 +120,14 @@ Generate the pairings for the next round using JaVaFo.
 None
 
 **Exception Flows:**  
-- Pairing generation error: The system displays a message
+- Pairing generation error: The system does not a ✅ 
 
 **Postconditions:**  
 - The new round pairings are saved  
 
 ---
 
-## ✅ Use Case: Submit Round Results
+## > Use Case: Submit Round Results
 
 **Name:**  
 Submit Round Results
@@ -143,16 +143,14 @@ The Arbiter records the results of matches after the round is completed.
 - The Arbiter is logged in  
 
 **Basic Flow:**  
-1. The Arbiter opens the results page  
-2. The Arbiter enters the results for all tables  
-3. The Arbiter submits the results  
+1. The Arbiter enters the results for all pairs
+2. The Arbiter submits the results  
 
 **Alternate Flows:**  
 None
 
 **Exception Flows:**  
-- Incomplete results:  
-  *"Round results are incomplete. Please fill in all required fields."*  
+- Incomplete results: The Arbiter can't submit the results. 
 
 **Postconditions:**  
 - Results are recorded and pending Organizer review  
@@ -295,7 +293,7 @@ Edit tournament settings (name, number of rounds, tiebreak rules, etc.) after cr
 - The Organizer is logged in  
 
 **Basic Flow:**  
-1. Open the tournament settings page  
+1. Open the tournament settings page 
 2. Update the required information  
 3. Save the changes  
 
