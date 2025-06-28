@@ -1,35 +1,30 @@
-# 🎯 Use Cases – Chess Tournament Management System
-
----
-
-## ✅ Use Case: Log In
+## > Use Case: Log In
 
 **Name:**  
 Log In
 
 **Actors:**  
-Admin, Organizer, Arbiter
+Organizer, Arbiter
 
 **Brief Description:**  
-Registered users (Admin, Organizer, Arbiter) log in to the system using their username and password to access role-specific functionalities.
+Registered users (Organizer, Arbiter) log in to the system using their username and password to access role-specific functionalities.
 
 **Preconditions:**  
 - The user is registered in the system  
 - Credentials are valid  
 
 **Basic Flow:**  
-1. The user navigates to the login page  
-2. The user enters their username and password  
-3. The system validates the credentials  
-4. The system determines the user's role  
-5. The user is redirected to their dashboard  
+1. The user enters their username and password  
+2. The system validates the credentials  
+3. The system determines the user's role  
+4. The user is redirected to their dashboard  
 
 **Alternate Flows:**  
 None
 
 **Exception Flows:**  
 - Invalid credentials: The system displays the message:  
-  *"The username or password is incorrect. Please try again."*  
+  *"Login failed, please check your data."*  
 - The user remains on the login page  
 
 **Postconditions:**  
@@ -39,7 +34,7 @@ None
 
 ---
 
-## ✅ Use Case: Create Tournament
+## > Use Case: Create Tournament
 
 **Name:**  
 Create Tournament
@@ -55,17 +50,18 @@ The Organizer creates a new tournament and configures its basic settings.
 
 **Basic Flow:**  
 1. The Organizer selects "Create Tournament"  
-2. The Organizer enters tournament details (name, number of rounds, scoring system, tiebreak rules)  
+2. The Organizer enters tournament details (name, number of rounds, scoring system, tiebreak rules, etc.)  
 3. The Organizer saves the configuration  
 
 **Alternate Flows:**  
-- Entering players manually or uploading a list  
+None
 
 **Exception Flows:**  
 - Incomplete input: The system highlights the required fields  
 
 **Postconditions:**  
 - The tournament is created and settings are saved successfully  
+ 
 
 ---
 
