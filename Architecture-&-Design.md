@@ -31,7 +31,7 @@ The Tournament Management System is based on a clear three-layer architecture:
 **Data Layer**
 - Built on **JPA** database.
 - Stores information about tournaments, matches, players, rounds, and standings.
-- Main tables: arbiters, players, matches, tournaments, rounds.
+- Main tables: arbiter, player, match, tournament, round, violation.
 
 The frontend communicates securely with the backend via **HTTP/JSON**, and the backend interacts with the database using **SQL queries**.
 
