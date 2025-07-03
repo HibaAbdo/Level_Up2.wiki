@@ -120,7 +120,7 @@ Generate the pairings for the next round using JaVaFo.
 None
 
 **Exception Flows:**  
-- Pairing generation error: The system does not a ✅ 
+None 
 
 **Postconditions:**  
 - The new round pairings are saved  
