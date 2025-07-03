@@ -1,12 +1,12 @@
 ## Functional Requirements:
 
-* The system allows secure login and role-based access for Admins, Organizers, and Arbiters. Admins can create, edit, and deactivate Organizer accounts. 
-* Organizers can create and manage tournaments, defining rules and tie-breaking criteria. 
+* The system allows secure login and role-based access for Organizers, and Arbiters.
+* Organizers can create and manage tournaments, deactivate Arbiters accounts, defining rules and tie-breaking criteria. 
 * The system automatically generates tournament pairings using JaVaFo, but Organizers can override pairings when needed. 
 * Arbiters can input results, record player violations, and add comments. 
 * Organizers must validate and finalize results before they are confirmed. 
 * The system tracks and logs player violations automatically. 
-* Users can export tournament reports in CSV and PDF formats.
+* Users can export tournament reports in CSV formats.
 
 ## Non-Functional Requirements:
 
