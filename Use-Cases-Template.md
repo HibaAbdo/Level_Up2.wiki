@@ -65,6 +65,37 @@ None
 
 ---
 
+## > Use Case: Manage Tournament Settings
+
+**Name:**  
+Manage Tournament Settings
+
+**Actor:**  
+Organizer
+
+**Brief Description:**  
+Edit tournament settings (name, number of rounds, tiebreak rules, etc.) after creation.
+
+**Preconditions:**  
+- The tournament exists  
+- The Organizer is logged in  
+
+**Basic Flow:**  
+1. Open the tournament settings page 
+2. Update the required information  
+3. Save the changes  
+
+**Alternate Flows:**  
+None
+
+**Exception Flows:**  
+- Invalid input: The system displays a message
+
+**Postconditions:**  
+- The tournament settings are updated  
+
+---
+
 ## > Use Case: Manage Players
 
 **Name:**  
@@ -136,7 +167,7 @@ Submit Round Results
 Arbiter
 
 **Brief Description:**  
-The Arbiter records the results of matches after the round is completed.
+The Arbiter records the results of matches after the round is completed and submit them.
 
 **Preconditions:**  
 - The round has been completed  
@@ -275,38 +306,6 @@ None
 **Postconditions:**  
 - The tournament is marked as archived  
 
----
-
-## > Use Case: Manage Tournament Settings
-
-**Name:**  
-Manage Tournament Settings
-
-**Actor:**  
-Organizer
-
-**Brief Description:**  
-Edit tournament settings (name, number of rounds, tiebreak rules, etc.) after creation.
-
-**Preconditions:**  
-- The tournament exists  
-- The Organizer is logged in  
-
-**Basic Flow:**  
-1. Open the tournament settings page 
-2. Update the required information  
-3. Save the changes  
-
-**Alternate Flows:**  
-None
-
-**Exception Flows:**  
-- Invalid input: The system displays a message
-
-**Postconditions:**  
-- The tournament settings are updated  
-
----
 
 
 <footer align="center">
