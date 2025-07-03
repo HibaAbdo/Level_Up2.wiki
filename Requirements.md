@@ -133,6 +133,6 @@ Ready to add other chess pairing systems in the future
 
 ##  Maintainability
 
-- Front-end is built with modular React components
+- Front-end is built with modular React components using Vite for fast builds and hot reload
 - Back-end uses Spring Boot with a clean layered architecture
 - Well-documented to ease maintenance and upgrades
