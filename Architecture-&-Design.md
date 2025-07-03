@@ -76,7 +76,6 @@ The database ensures that all changes made through the interfaces are persisted 
 | matches| id, tableNumber, whitePlayer, blackPlayer, result, isBye, round|
 |violation| id, type, description, player, round|
 
-[Blank diagram (1).pdf](https://github.com/user-attachments/files/19948920/Blank.diagram.1.pdf)
-
+[Blank diagram (6).pdf](https://github.com/user-attachments/files/21047490/Blank.diagram.6.pdf)
 
 
