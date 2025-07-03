@@ -63,7 +63,8 @@ The database ensures that all changes made through the interfaces are persisted 
 
 ## ![data](https://github.com/user-attachments/assets/f77262d9-a9cb-4128-b851-8c3a288c0cb9) Database Design
 
-![Blank diagram (3)](https://github.com/user-attachments/assets/58e053eb-cb8e-447e-837c-38d24d232fbe)
+![Blank diagram](https://github.com/user-attachments/assets/519319d9-1e51-4503-9d97-792117590615)
+
 
 ---
 
@@ -76,6 +77,5 @@ The database ensures that all changes made through the interfaces are persisted 
 | matches| id, tableNumber, whitePlayer, blackPlayer, result, isBye, round|
 |violation| id, type, description, player, round|
 
-[Blank diagram (6).pdf](https://github.com/user-attachments/files/21047490/Blank.diagram.6.pdf)
-
+[LevelUP2 Design.pdf](https://github.com/user-attachments/files/21047499/LevelUP2.Design.pdf)
 
