@@ -1,7 +1,6 @@
 This section outlines the architectural design and layered structure of the web application, providing an overview of the components and their interactions.
 
-## ![image](https://github.com/user-attachments/assets/692cfbd0-5738-4431-9699-b9f64a53ca90)
-[Architecture.pdf](https://github.com/user-attachments/files/21047069/Architecture.pdf)
+##
 
 Level_Up2 is a **Tournament Management System**, designed as a **web application** to help Organizers and Arbiters **manage chess tournaments** efficiently.
 
@@ -14,8 +13,8 @@ The system ensures **organized tournament management**, and **efficient collabor
 ---
 
 ## ![database (2)](https://github.com/user-attachments/assets/12331e70-8803-4ece-8652-c7ca86386332) Architecture - Three Tier Model
-![image](https://github.com/user-attachments/assets/e4df6b60-9867-49cd-bff2-c1024a584c11)
-[Architecture .pdf](https://github.com/user-attachments/files/21045467/Architecture.pdf)
+ ![image](https://github.com/user-attachments/assets/692cfbd0-5738-4431-9699-b9f64a53ca90)
+[Architecture.pdf](https://github.com/user-attachments/files/21047069/Architecture.pdf)
 
 
 The Tournament Management System is based on a clear three-layer architecture:
