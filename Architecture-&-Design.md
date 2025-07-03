@@ -69,12 +69,12 @@ The database ensures that all changes made through the interfaces are persisted 
 
 | Collection Name | Attributes |
 |:----------------|:-----------|
-| tournaments | id, name, country, city, start_date, end_date, rounds, number_of_players, type, bye_value, tie_breakers, arbiter_id, players|
-| players | id, player_id, gender, name, rating, birth_year, country, fide_id, total_score, rank, confirm_attendance, tournament_id, white_player, black_player|
-| arbiters| id, name, title, fide_id, tournament_id|
-| rounds | id, round_number, tournament_id, matches|
-| matches| id, table_number, white_player_id, black_player_id, result, round_id|
-
+| tournament | id, name, country, city, startDate, endDate, rounds, status, numPlayers, type, ByeValue, tieBreakers, arbiter, players, roundsList|
+| player | id, name, gender, name, rating, birthYear, country, fideId, email, kFactor, extraPoints, confirmAttendance, tournament, disabled|
+| arbiters| id, name, title, fideId, tournament|
+| rounds | id, roundNumber, tournament, matches, completed|
+| matches| id, tableNumber, whitePlayer, blackPlayer, result, isBye, round|
+|violation| id, type, description, player, round|
 
 [Blank diagram (1).pdf](https://github.com/user-attachments/files/19948920/Blank.diagram.1.pdf)
 
