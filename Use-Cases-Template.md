@@ -188,7 +188,7 @@ None
 
 ---
 
-## > Use Case: View Pairings
+## > Use Case: View Pairs
 
 **Name:**  
 View Pairings
