@@ -13,8 +13,7 @@ The system ensures **organized tournament management**, and **efficient collabor
 ---
 
 ## ![database (2)](https://github.com/user-attachments/assets/12331e70-8803-4ece-8652-c7ca86386332) Architecture - Three Tier Model
-![WhatsApp Image 2025-04-28 at 22 01 15_80295544](https://github.com/user-attachments/assets/c6c69697-e9f6-4ef2-ad69-e97bbc7dde70)
-[Architecture .pdf](https://github.com/user-attachments/files/19947229/Architecture.pdf)
+![image](https://github.com/user-attachments/assets/e4df6b60-9867-49cd-bff2-c1024a584c11)[Architecture .pdf](https://github.com/user-attachments/files/19947229/Architecture.pdf)
 
 
 The Tournament Management System is based on a clear three-layer architecture:
