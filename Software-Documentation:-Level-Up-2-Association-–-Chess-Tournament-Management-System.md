@@ -105,3 +105,6 @@ At this stage, there is no hosted version, as per the association's request. The
 ## 6. Support
 
 - No official support.
+---
+[תיעוד התוכנה.pdf](https://github.com/user-attachments/files/21300740/default.pdf)
+
